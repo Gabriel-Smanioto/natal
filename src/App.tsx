@@ -362,7 +362,7 @@ export default function App() {
                         className="w-full shrink-0 h-full min-h-[260px] sm:min-h-[400px] flex items-center justify-center cursor-pointer group relative"
                       >
                         <img
-                          src={item.imageUrl || '/assets/aistudio/bandeja_e067eda8.png'}
+                          src={item.imageUrl || 'assets/aistudio/bandeja_e067eda8.png'}
                           alt={item.name}
                           referrerPolicy="no-referrer"
                           className={`w-full h-full max-h-[290px] sm:max-h-[410px] transition-transform duration-300 ease-out group-hover:scale-[1.02] ${

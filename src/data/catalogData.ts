@@ -92,7 +92,7 @@ export const INITIAL_PRODUCTS: CatalogProduct[] = [
     leadTime: '2 a 3 dias úteis',
     description:
       'Borda sinuosa em ondas contínuas com textura externa canelada de alta definição. Ideal como base para os bonecos natalinos, panetone ou centro da mesa da ceia.',
-    imageUrl: '/assets/aistudio/bandeja_e067eda8.png',
+    imageUrl: 'assets/aistudio/bandeja_e067eda8.png',
     imageFit: 'contain',
     defaultColorId: 'areia-champagne',
     availableColorIds: [
@@ -117,7 +117,7 @@ export const INITIAL_PRODUCTS: CatalogProduct[] = [
     leadTime: '3 a 5 dias úteis',
     description:
       'Conjunto completo com a Bandeja Ondulada Ribbed, Papai Noel, Rena e Pinheiro em textura crochê além do letreiro festivo. Pronto para decorar aparadores e mesas.',
-    imageUrl: '/assets/aistudio/kit-natalino_1f5f9be9.jfif',
+    imageUrl: 'assets/aistudio/kit-natalino_1f5f9be9.jfif',
     imageFit: 'cover',
     defaultColorId: 'padrao-original',
     availableColorIds: ['padrao-original', 'areia-champagne'],
@@ -134,7 +134,7 @@ export const INITIAL_PRODUCTS: CatalogProduct[] = [
     leadTime: '2 a 3 dias úteis',
     description:
       'Jogo com 4 porta-copos redondos em relevo 3D multicolorido (Papai Noel, Rena, Boneco de Neve e Árvore) acompanhados de suporte organizador preto.',
-    imageUrl: '/assets/aistudio/papai-noel-e-rena_ed518cd9.webp',
+    imageUrl: 'assets/aistudio/papai-noel-e-rena_ed518cd9.webp',
     imageFit: 'cover',
     defaultColorId: 'padrao-original',
     availableColorIds: ['padrao-original'],
@@ -151,7 +151,7 @@ export const INITIAL_PRODUCTS: CatalogProduct[] = [
     leadTime: '1 a 2 dias úteis',
     description:
       'Porta-copos divertido em formato de biscoito de canela sorridente com cobertura escorrendo em relevo 3D nas cores caramelo e creme.',
-    imageUrl: '/assets/aistudio/biscoito_f36fc6d1.webp',
+    imageUrl: 'assets/aistudio/biscoito_f36fc6d1.webp',
     imageFit: 'cover',
     defaultColorId: 'padrao-original',
     availableColorIds: ['padrao-original', 'terracota-suave'],
@@ -167,7 +167,7 @@ export const INITIAL_PRODUCTS: CatalogProduct[] = [
     leadTime: '2 dias úteis',
     description:
       'Conjunto de cortadores com marcador de detalhes em relevo para biscoitos amanteigados e pasta americana: Papai Noel, Mamãe Noel, Biscoito, Boneco de Neve, Árvore e Bola.',
-    imageUrl: '/assets/aistudio/conjunto-cortador-biscoito_b0117cc3.webp',
+    imageUrl: 'assets/aistudio/conjunto-cortador-biscoito_b0117cc3.webp',
     imageFit: 'cover',
     defaultColorId: 'padrao-original',
     availableColorIds: ['padrao-original', 'branco-alabastro', 'borgonha-natalino'],
@@ -183,7 +183,7 @@ export const INITIAL_PRODUCTS: CatalogProduct[] = [
     leadTime: '2 a 3 dias úteis',
     description:
       'Miniatura colecionável com efeito visual de tricô/crochê impresso diretamente em 3D. Acabamento fosco aveludado sem pintura — as cores são dos próprios filamentos.',
-    imageUrl: '/assets/aistudio/papai-noel_cbde9e0c.webp',
+    imageUrl: 'assets/aistudio/papai-noel_cbde9e0c.webp',
     imageFit: 'contain',
     defaultColorId: 'padrao-original',
     availableColorIds: ['padrao-original'],
@@ -199,7 +199,7 @@ export const INITIAL_PRODUCTS: CatalogProduct[] = [
     leadTime: '2 a 3 dias úteis',
     description:
       'Companheira perfeita do Papai Noel Crochê, com coque branco texturizado, avental detalhado e botinhas pretas em impressão multicolorida.',
-    imageUrl: '/assets/aistudio/mamae-noel_57960a44.webp',
+    imageUrl: 'assets/aistudio/mamae-noel_57960a44.webp',
     imageFit: 'contain',
     defaultColorId: 'padrao-original',
     availableColorIds: ['padrao-original'],
@@ -215,7 +215,7 @@ export const INITIAL_PRODUCTS: CatalogProduct[] = [
     leadTime: '2 dias úteis',
     description:
       'Boneco de neve fofo com textura de ponto tricô, gorro com pompom e cachecol vermelho em alto-relevo.',
-    imageUrl: '/assets/aistudio/boneco-neve_b0c81719.webp',
+    imageUrl: 'assets/aistudio/boneco-neve_b0c81719.webp',
     imageFit: 'contain',
     defaultColorId: 'padrao-original',
     availableColorIds: ['padrao-original'],
@@ -231,7 +231,7 @@ export const INITIAL_PRODUCTS: CatalogProduct[] = [
     leadTime: '2 dias úteis',
     description:
       'Gingerbread sentado em textura crochê caramelo com detalhes em glacê branco e botões vermelhos.',
-    imageUrl: '/assets/aistudio/biscoito_e31cb906.webp',
+    imageUrl: 'assets/aistudio/biscoito_e31cb906.webp',
     imageFit: 'contain',
     defaultColorId: 'padrao-original',
     availableColorIds: ['padrao-original'],
@@ -247,7 +247,7 @@ export const INITIAL_PRODUCTS: CatalogProduct[] = [
     leadTime: '2 dias úteis',
     description:
       'Gnomo escandinavo em textura tricô com gorro vermelho pontudo, barba volumosa branca e luvinhas pretas.',
-    imageUrl: '/assets/aistudio/gnomo_9ccf6371.webp',
+    imageUrl: 'assets/aistudio/gnomo_9ccf6371.webp',
     imageFit: 'contain',
     defaultColorId: 'padrao-original',
     availableColorIds: ['padrao-original'],
@@ -263,7 +263,7 @@ export const INITIAL_PRODUCTS: CatalogProduct[] = [
     leadTime: '2 dias úteis',
     description:
       'Ursinho polar branco em textura tricô usando gorro vermelho de Papai Noel.',
-    imageUrl: '/assets/aistudio/polar_ce4f92a6.webp',
+    imageUrl: 'assets/aistudio/polar_ce4f92a6.webp',
     imageFit: 'contain',
     defaultColorId: 'padrao-original',
     availableColorIds: ['padrao-original'],
@@ -279,7 +279,7 @@ export const INITIAL_PRODUCTS: CatalogProduct[] = [
     leadTime: '2 dias úteis',
     description:
       'Rena sentada com textura tricô em tom caramelo, chifres marrom escuro e nariz vermelho em destaque.',
-    imageUrl: '/assets/aistudio/rena_753d8ddf.webp',
+    imageUrl: 'assets/aistudio/rena_753d8ddf.webp',
     imageFit: 'contain',
     defaultColorId: 'padrao-original',
     availableColorIds: ['padrao-original'],
@@ -295,7 +295,7 @@ export const INITIAL_PRODUCTS: CatalogProduct[] = [
     leadTime: '2 a 4 dias úteis',
     description:
       'Par de renas em pé com textura tramada estilo amigurumi em tom areia/kraft natural. Sofisticadas para compor lareiras, estantes e aparadores com pisca-pisca.',
-    imageUrl: '/assets/aistudio/rena-croche_e283e5b7.webp',
+    imageUrl: 'assets/aistudio/rena-croche_e283e5b7.webp',
     imageFit: 'cover',
     defaultColorId: 'padrao-original',
     availableColorIds: ['padrao-original', 'areia-champagne', 'branco-alabastro'],
@@ -312,7 +312,7 @@ export const INITIAL_PRODUCTS: CatalogProduct[] = [
     leadTime: '2 dias úteis',
     description:
       'Anjinho delicado em textura tricô com asinhas brancas, mãos em oração e auréola dourada.',
-    imageUrl: '/assets/aistudio/anjinho_0f45c5af.webp',
+    imageUrl: 'assets/aistudio/anjinho_0f45c5af.webp',
     imageFit: 'contain',
     defaultColorId: 'padrao-original',
     availableColorIds: ['padrao-original'],
@@ -328,7 +328,7 @@ export const INITIAL_PRODUCTS: CatalogProduct[] = [
     leadTime: '2 dias úteis',
     description:
       'Miniatura temática com textura de crochê em túnica branca e cabelos castanhos, ideal para compor presépios afetivos.',
-    imageUrl: '/assets/aistudio/jesus_d4a7fa3e.webp',
+    imageUrl: 'assets/aistudio/jesus_d4a7fa3e.webp',
     imageFit: 'contain',
     defaultColorId: 'padrao-original',
     availableColorIds: ['padrao-original'],
@@ -344,7 +344,7 @@ export const INITIAL_PRODUCTS: CatalogProduct[] = [
     leadTime: '3 a 4 dias úteis',
     description:
       'Escultura de presépio contemporâneo retratando José, Maria e o Menino Jesus em linhas fluidas e tons neutros acolhedores para decoração atemporal.',
-    imageUrl: '/assets/aistudio/jesus-maria-jose_2a58bca0.webp',
+    imageUrl: 'assets/aistudio/jesus-maria-jose_2a58bca0.webp',
     imageFit: 'cover',
     defaultColorId: 'padrao-original',
     availableColorIds: ['padrao-original', 'branco-alabastro', 'areia-champagne'],
@@ -361,7 +361,7 @@ export const INITIAL_PRODUCTS: CatalogProduct[] = [
     leadTime: '1 a 2 dias úteis',
     description:
       'Conjunto com 10 pingentes de floco de neve de modelos variados com passador superior para árvore, guirlandas ou embrulhos de presente.',
-    imageUrl: '/assets/aistudio/flocos_7a5756ba.webp',
+    imageUrl: 'assets/aistudio/flocos_7a5756ba.webp',
     imageFit: 'cover',
     defaultColorId: 'branco-alabastro',
     availableColorIds: ['branco-alabastro', 'ouro-seda', 'areia-champagne'],
@@ -378,7 +378,7 @@ export const INITIAL_PRODUCTS: CatalogProduct[] = [
     leadTime: '1 a 2 dias úteis',
     description:
       'Laço natalino volumétrico com dobras suaves e argola integrada para pendurar na árvore de Natal ou puxadores de porta.',
-    imageUrl: '/assets/aistudio/lacinho_32c1c59e.webp',
+    imageUrl: 'assets/aistudio/lacinho_32c1c59e.webp',
     imageFit: 'cover',
     defaultColorId: 'padrao-original',
     availableColorIds: ['padrao-original', 'borgonha-natalino', 'ouro-seda', 'branco-alabastro'],
@@ -394,7 +394,7 @@ export const INITIAL_PRODUCTS: CatalogProduct[] = [
     leadTime: '2 dias úteis',
     description:
       'Coleção completa com 12 ícones clássicos de Natal em relevo bicolor: Papai Noel, Rena, Boneco de Neve, Bengala, Árvore, Biscoito, Meia, Sino, Presente, Trenó, Bola e Floco.',
-    imageUrl: '/assets/aistudio/enfeites-padrao_ddda211e.png',
+    imageUrl: 'assets/aistudio/enfeites-padrao_ddda211e.png',
     imageFit: 'contain',
     defaultColorId: 'padrao-original',
     availableColorIds: ['padrao-original', 'verde-pinheiro', 'ouro-seda'],
@@ -410,7 +410,7 @@ export const INITIAL_PRODUCTS: CatalogProduct[] = [
     leadTime: '2 dias úteis',
     description:
       'Enfeites de árvore em estilo biscoito de gengibre com traços de glacê branco em relevo. Leves, resistentes e laváveis.',
-    imageUrl: '/assets/aistudio/enfeite-biscoitos_18988531.webp',
+    imageUrl: 'assets/aistudio/enfeite-biscoitos_18988531.webp',
     imageFit: 'cover',
     defaultColorId: 'padrao-original',
     availableColorIds: ['padrao-original'],
@@ -426,7 +426,7 @@ export const INITIAL_PRODUCTS: CatalogProduct[] = [
     leadTime: '2 dias úteis',
     description:
       'Cartela interativa de montar sem cola (12 peças encaixáveis). Acompanha mini pinheiros, boneco de neve, biscoito e abertura traseira para vela LED.',
-    imageUrl: '/assets/aistudio/casa-gengibre_6f40608c.webp',
+    imageUrl: 'assets/aistudio/casa-gengibre_6f40608c.webp',
     imageFit: 'cover',
     defaultColorId: 'padrao-original',
     availableColorIds: ['padrao-original'],
@@ -443,7 +443,7 @@ export const INITIAL_PRODUCTS: CatalogProduct[] = [
     leadTime: '2 dias úteis',
     description:
       'Cartela plana para destacar e montar em casa sem cola, formando uma casinha natalina vermelha com telhado nevado, boneco de neve e duas árvores.',
-    imageUrl: '/assets/aistudio/casa-natalina_eaad2b5c.webp',
+    imageUrl: 'assets/aistudio/casa-natalina_eaad2b5c.webp',
     imageFit: 'contain',
     defaultColorId: 'padrao-original',
     availableColorIds: ['padrao-original'],
@@ -459,7 +459,7 @@ export const INITIAL_PRODUCTS: CatalogProduct[] = [
     leadTime: '2 a 3 dias úteis',
     description:
       'Cartela temática multicolorida com porta vermelha, guirlanda, chaminé nevada, jardim e dois pinheiros decorados para montar em família.',
-    imageUrl: '/assets/aistudio/casinha_de_biscoito_e048ff98.png',
+    imageUrl: 'assets/aistudio/casinha_de_biscoito_e048ff98.png',
     imageFit: 'contain',
     defaultColorId: 'padrao-original',
     availableColorIds: ['padrao-original'],
@@ -475,7 +475,7 @@ export const INITIAL_PRODUCTS: CatalogProduct[] = [
     leadTime: '1 a 2 dias úteis',
     description:
       'Versão monocromática branca minimalista com janelas vazadas e texturas de tijolinho. Perfeita para decoração nórdica ou para personalizar pintando.',
-    imageUrl: '/assets/aistudio/casinha-nevada_501051a4.png',
+    imageUrl: 'assets/aistudio/casinha-nevada_501051a4.png',
     imageFit: 'contain',
     defaultColorId: 'branco-alabastro',
     availableColorIds: ['branco-alabastro', 'areia-champagne', 'verde-pinheiro'],
@@ -491,7 +491,7 @@ export const INITIAL_PRODUCTS: CatalogProduct[] = [
     leadTime: '2 a 3 dias úteis',
     description:
       'Cenário completo em cartela com base nevada encaixável, igreja com sino, casinha, pinheiro decorado, postes de luz e Papai Noel.',
-    imageUrl: '/assets/aistudio/vila-gengibre_d6a855ef.png',
+    imageUrl: 'assets/aistudio/vila-gengibre_d6a855ef.png',
     imageFit: 'contain',
     defaultColorId: 'padrao-original',
     availableColorIds: ['padrao-original'],

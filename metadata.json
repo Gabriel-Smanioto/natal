@@ -1,0 +1,6 @@
+{
+  "name": "Ateliê Natal 3D — Catálogo de Peças Escultóricas",
+  "description": "Catálogo de Natal para peças exclusivas impressas em 3D: bandejas onduladas, árvores minimalistas, porta-velas e enfeites sob encomenda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
